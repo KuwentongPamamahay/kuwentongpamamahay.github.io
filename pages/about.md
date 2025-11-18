@@ -55,7 +55,7 @@ We were fortunate that an opportunity came up with the one time Provincial 150 T
 - Jocelle Refol
 - Kathleen Zaragosa
 
-Community Consultants
+Community Consultant
 - Alyssa Sy de Jesus
 
 **University of British Columbia**
@@ -70,14 +70,14 @@ Community Consultants
 - Szu Shen
 - amanda wan
 
-[Public Humanities Hub](publichumanities.ubc.ca) & [PhD Arts Co-op Placement](https://artscoop.ubc.ca/graduate/phd-co-op/)
-- Sydney Lines, Digital Developer 
+[PhD Arts Co-op Placement](https://artscoop.ubc.ca/graduate/phd-co-op/)
+- Sydney Lines, Digital Developer
 
 ## Partners and Sponsors
 
 {% include feature/image.html objectid="/assets/img/kp-sponsors.png" width="75" %}
 
-We gratefully acknowledge the financial support of the Province of British Columbia through the [150 Time Immemorial Grant Program](https://heritagebc.ca/funding/gov-funding/150-time-immemorial-grant-program/), the [City of Vancouver Cultural Grants Program](https://vancouver.ca/people-programs/cultural-grants-program.aspx), the [Mitacs Business Strategy Internship](https://www.mitacs.ca/our-programs/business-strategy-internship/), and the Quan Lee Excellence Fund in [Asian Canadian and Asian Migration Studies](https://acam.arts.ubc.ca/). In kind support provided by the [UBC Public Humanities Hub](https://publichumanities.ubc.ca/).
+We gratefully acknowledge the financial support of the Province of British Columbia through the [150 Time Immemorial Grant Program](https://heritagebc.ca/funding/gov-funding/150-time-immemorial-grant-program/), the [City of Vancouver Cultural Grants Program](https://vancouver.ca/people-programs/cultural-grants-program.aspx), the [Mitacs Business Strategy Internship](https://www.mitacs.ca/our-programs/business-strategy-internship/), and the Quan Lee Excellence Fund in [Asian Canadian and Asian Migration Studies](https://acam.arts.ubc.ca/). This project also grew from conversations that happened in co-hosted events with the [UBC Public Humanities Hub](https://publichumanities.ubc.ca/) in 2021, who provided in kind grant writing support for the Heritage BC fund.
 
 ## Image Credits
 
